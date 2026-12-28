@@ -1,0 +1,11 @@
+POLIKLINIKA — ЗАПУСК
+
+1) Распакуйте архив в отдельную папку.
+2) Токен бота уже вставлен в config.py.
+3) Запустите START.bat — бот запустится сразу.
+
+Команды Discord: /giverole и /giverole2.
+
+Включите SERVER MEMBERS INTENT в Discord Developer Portal.
+Боту нужны: Manage Roles, View Channel, Send Messages, Embed Links, Read Message History.
+Роль бота должна стоять выше ролей, которыми он управляет.
